@@ -1,0 +1,1 @@
+This repo uses localStorage for data and includes instructions in README.md
